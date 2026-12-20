@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "title": "Clockwork Orchard",
+    "year": 2025,
+    "publisher": "Foxglove Press",
+    "role": "Co-designer",
+    "collaborator": "Marek Nowak",
+    "players": "2-4",
+    "status": "Released"
+  },
+  {
+    "title": "Nine Lanterns",
+    "year": 2024,
+    "publisher": "Foxglove Press",
+    "role": "Designer",
+    "collaborator": null,
+    "players": "2",
+    "status": "Released"
+  },
+  {
+    "title": "Saltmarsh",
+    "year": 2024,
+    "publisher": "Kowalski Game Design",
+    "role": "Designer",
+    "collaborator": null,
+    "players": "1-5",
+    "status": "Released"
+  },
+  {
+    "title": "The Cartographer's Dilemma",
+    "year": 2023,
+    "publisher": "Foxglove Press",
+    "role": "Designer",
+    "collaborator": null,
+    "players": "1-4",
+    "status": "Released"
+  },
+  {
+    "title": "Tea & Treason",
+    "year": 2022,
+    "publisher": "Buttonwood Games",
+    "role": "Co-designer",
+    "collaborator": "Marek Nowak",
+    "players": "3-5",
+    "status": "Released"
+  },
+  {
+    "title": "Harbour Lights",
+    "year": 2021,
+    "publisher": "Buttonwood Games",
+    "role": "Designer",
+    "collaborator": null,
+    "players": "2",
+    "status": "Released"
+  }
+]
